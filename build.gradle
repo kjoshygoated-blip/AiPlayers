@@ -22,7 +22,6 @@ dependencies {
 }
 
 loom {
-    splitEnvironmentSourceSets()
     mods {
         "ai-players" {
             sourceSet sourceSets.main
