@@ -1,1 +1,20 @@
-{"schemaVersion":1,"id":"ai-players","version":"3.0.0","name":"AI Players V3 - Talk By Name","description":"Say his name + tell him anything, he chats and does it. Fabric 26.3","authors":["Love"],"license":"MIT","environment":"*","entrypoints":{"main":["com.love.aiplayers.AIPlayersMod"],"client":["com.love.aiplayers.AIPlayersClient"]},"depends":{"fabricloader":">=0.16.0","minecraft":"~26.3","java":">=21","fabric-api":"*"}}
+{
+  "schemaVersion": 1,
+  "id": "ai-players",
+  "version": "3.0.0",
+  "name": "AI Players V3 - Talk By Name",
+  "description": "Say his name + tell him anything, he chats and does it. Fabric 1.21.1",
+  "authors": ["Love"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.love.aiplayers.AIPlayersMod"],
+    "client": ["com.love.aiplayers.AIPlayersClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
