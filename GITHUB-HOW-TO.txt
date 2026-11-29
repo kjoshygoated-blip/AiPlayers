@@ -1,0 +1,9 @@
+
+HOW TO BUILD WITH GITHUB - NO GRADLEW NEEDED!
+1. Go to github.com > Sign up free
+2. New repository > Name: ai-players-mod > Public > Create
+3. Add file > Upload files > Drag ALL files from this zip (including .github folder!) > Commit
+4. Click Actions tab > Wait for green checkmark (2-3 min)
+5. Click green build > Scroll to Artifacts > Download ai-players-v3-jar
+6. Unzip -> Put .jar in Horizon > Mods folder!
+If red X, copy error and send to me!
